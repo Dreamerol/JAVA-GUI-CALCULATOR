@@ -284,10 +284,6 @@ The purpose of this project is to demonstrate how to:
 
 
 
-
-
-
-
 <h2 align="center">⭐ Explore repos & star favorites</h2>
 
 <div align="center">
